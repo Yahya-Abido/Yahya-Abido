@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Yahya Abdi
 
-<!--
-**Yahya-Abido/Yahya-Abido** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year DEC student in Computer Science Techniques at Collège Universel in Montreal, graduating June 30, 2027, with an internship to complete. I'm looking for a full-time internship from January to May 2027 in Montreal, in software development, IT support or information technology, with the goal of moving into a full-time role in my field afterwards.
 
-Here are some ideas to get you started:
+Finissant en techniques de l'informatique à Montréal, à la recherche d'un stage à temps plein de janvier à mai 2027. Français et anglais avancés.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm good at
+
+- **Languages & web** : Java, C#, Python, JavaScript, PHP, SQL, HTML5/CSS3, REST APIs
+- **Mobile & IoT** : Android Studio, MQTT / HiveMQ
+- **Data** : MySQL, SQL Server
+- **Systems & support** : Windows, Linux, TCP/IP, PC assembly, maintenance and troubleshooting
+- **Ways of working** : Git, GitHub, Agile
+
+Strongest coursework: database application development (91), transactional website project (90) and Programming I (87).
+
+## Team projects
+
+- **Connected IoT system** — team project. My contribution: MQTT/HiveMQ messaging and diagnostics.
+- **Club Sentiers Nature** — Android app built by a team of four using Agile and Android Studio.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/yahya-abdi-921197325/
+- Montreal, Quebec, Canada — legally authorized to work in Canada
