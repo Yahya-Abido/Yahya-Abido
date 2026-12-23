@@ -21,7 +21,7 @@ Strongest coursework: database application development (91), transactional websi
 ## Team projects
 
 - **Connected IoT system** — team project. My contribution: MQTT/HiveMQ messaging and diagnostics.
-- **Club Sentiers Nature** — Android app built by a team of four using Agile and Android Studio.
+- **[Club Sentiers Nature](https://github.com/Yahya-Abido/club_sentier)** — Android app built by a team of four using Agile and Android Studio.
 
 ## Contact
 
