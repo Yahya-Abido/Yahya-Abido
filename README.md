@@ -9,7 +9,10 @@ Finissant en techniques de l'informatique à Montréal, à la recherche d'un sta
 - **Languages & web** : Java, C#, Python, JavaScript, PHP, SQL, HTML5/CSS3, REST APIs
 - **Mobile & IoT** : Android Studio, MQTT / HiveMQ
 - **Data** : MySQL, SQL Server
-- **Systems & support** : Windows, Linux, TCP/IP, PC assembly, maintenance and troubleshooting
+- **Systems & support** : Windows, Linux, PC assembly, maintenance and troubleshooting
+- **Virtualization (advanced)** : VirtualBox, VMware, setting up and running Windows and Linux virtual machines
+- **Networking** : TCP/IP, IP addressing and address ranges, DNS, cabling, network hardware, Cisco Packet Tracer
+- **Cybersecurity** : ethical hacking (authorization and scope, attack methods and tools), vulnerability scanning with Nessus in virtual labs (attacker machine and target machine such as Metasploitable)
 - **Ways of working** : Git, GitHub, Agile
 
 Strongest coursework: database application development (91), transactional website project (90) and Programming I (87).
