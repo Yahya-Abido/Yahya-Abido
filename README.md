@@ -1,8 +1,8 @@
 # Hi, I'm Yahya Abdi
 
-Final-year DEC student in Computer Science Techniques at Collège Universel in Montreal, graduating June 30, 2027, with an internship to complete. I'm looking for a full-time internship from January to May 2027 in Montreal, in software development, IT support or information technology, with the goal of moving into a full-time role in my field afterwards.
+Final-year DEC student in Computer Science Techniques at Collège Universel in Montreal, graduating June 30, 2027, with an internship to complete. I'm looking for a six-month full-time internship for winter 2027, starting in January, in Montreal, in software development, IT support or information technology, with the goal of moving into a full-time role in my field afterwards.
 
-Finissant en techniques de l'informatique à Montréal, à la recherche d'un stage à temps plein de janvier à mai 2027. Français et anglais avancés.
+Finissant en techniques de l'informatique à Montréal, à la recherche d'un stage d'hiver 2027 de six mois à temps plein, dès janvier. Français et anglais avancés.
 
 ## What I'm good at
 
@@ -20,7 +20,7 @@ Strongest coursework: database application development (91), transactional websi
 
 ## Projects
 
-- **Connected IoT system** — team project. My contribution: MQTT/HiveMQ messaging and diagnostics.
+- **Connected IoT system** — team project. My contribution: mainly the mobile and web interfaces, plus the database side.
 - **[Club Sentiers Nature](https://github.com/Yahya-Abido/club_sentier)** — Android app built by a team of four using Agile and Android Studio.
 - **[Nessus lab](https://github.com/Yahya-Abido/labo-nessus-metasploitable)** — two Linux VMs in VirtualBox, and a Nessus scan of the vulnerable one (Metasploitable 2).
 
