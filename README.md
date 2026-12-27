@@ -10,10 +10,10 @@ Finissant en techniques de l'informatique à Montréal, à la recherche d'un sta
 - **Mobile & IoT** : Android Studio, MQTT / HiveMQ
 - **Data** : MySQL, SQL Server
 - **Systems & support** : Windows, Linux, PC assembly, maintenance and troubleshooting
-- **Virtualization (advanced)** : VirtualBox, VMware, setting up and running Windows and Linux virtual machines
-- **Networking** : TCP/IP, IP addressing and address ranges, DNS, cabling, network hardware, Cisco Packet Tracer
-- **Cybersecurity** : ethical hacking (authorization and scope, attack methods and tools), vulnerability scanning with Nessus in virtual labs (attacker machine and target machine such as Metasploitable)
-- **Artificial intelligence** : advanced use of AI systems for coding, automation, sorting and filtering data, and troubleshooting
+- **Virtualization** : VirtualBox and VMware, I'm very comfortable with Windows and Linux VMs
+- **Networking** : TCP/IP, IP addressing, DNS, cabling, network hardware, Packet Tracer
+- **Cybersecurity** : ethical hacking basics, vulnerability scans with Nessus in my own lab
+- **AI** : I use it a lot, to code, automate things, sort data and fix problems
 - **Ways of working** : Git, GitHub, Agile
 
 Strongest coursework: database application development (91), transactional website project (90) and Programming I (87).
@@ -22,7 +22,7 @@ Strongest coursework: database application development (91), transactional websi
 
 - **Connected IoT system** — team project. My contribution: MQTT/HiveMQ messaging and diagnostics.
 - **[Club Sentiers Nature](https://github.com/Yahya-Abido/club_sentier)** — Android app built by a team of four using Agile and Android Studio.
-- **[Nessus and Metasploitable 2 lab](https://github.com/Yahya-Abido/labo-nessus-metasploitable)** — small VirtualBox lab: a Nessus scan of a vulnerable machine on an isolated network, with help from an AI assistant.
+- **[Nessus lab](https://github.com/Yahya-Abido/labo-nessus-metasploitable)** — two Linux VMs in VirtualBox, and a Nessus scan of the vulnerable one (Metasploitable 2).
 
 ## Contact
 
