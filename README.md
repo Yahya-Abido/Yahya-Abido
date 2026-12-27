@@ -18,10 +18,11 @@ Finissant en techniques de l'informatique à Montréal, à la recherche d'un sta
 
 Strongest coursework: database application development (91), transactional website project (90) and Programming I (87).
 
-## Team projects
+## Projects
 
 - **Connected IoT system** — team project. My contribution: MQTT/HiveMQ messaging and diagnostics.
 - **[Club Sentiers Nature](https://github.com/Yahya-Abido/club_sentier)** — Android app built by a team of four using Agile and Android Studio.
+- **[Nessus and Metasploitable 2 lab](https://github.com/Yahya-Abido/labo-nessus-metasploitable)** — small VirtualBox lab: a Nessus scan of a vulnerable machine on an isolated network, with help from an AI assistant.
 
 ## Contact
 
